@@ -1,0 +1,13 @@
+name = "podcast-video-bot"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[vars]
+GROUP_ID = "-100XXXXXXXXXX"   # private group/channel where videos are stored
+OWNER_ID = "123456789"        # Telegram user ID of the owner
+
+# Secrets (set with: wrangler secret put NAME): BOT_TOKEN, WEBHOOK_SECRET
